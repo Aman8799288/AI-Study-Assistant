@@ -1,0 +1,52 @@
+subject,topic,question,answer
+Python,Basics,What is a variable in Python?,"A variable is a named reference to a value stored in memory. In Python you create one by assigning a value, for example x = 10, and no type declaration is needed."
+Python,Basics,What is the difference between a list and a tuple?,"A list is mutable, so its items can be changed after creation, while a tuple is immutable. Lists use square brackets and tuples use parentheses."
+Python,Basics,What is a dictionary in Python?,"A dictionary stores data as key-value pairs inside curly braces, such as {'name': 'Asha'}. Keys must be unique and hashable, and lookups by key are very fast."
+Python,Functions,What is a function in Python?,A function is a reusable block of code defined with the def keyword. It can take parameters and return a value using return.
+Python,Functions,What is a lambda function?,"A lambda is a small anonymous function written in one line, for example lambda x: x * 2. It is often used with map, filter and sorted."
+Python,OOP,What is a class in Python?,"A class is a blueprint for creating objects. It bundles data (attributes) and behaviour (methods) together, and objects are created by calling the class."
+Python,OOP,What is inheritance?,Inheritance lets a child class reuse and extend the attributes and methods of a parent class. It is written as class Child(Parent).
+Python,Basics,What is a list comprehension?,"A list comprehension is a short way to build a list from a loop, for example [x*x for x in range(5)]. It is usually more readable and faster than an equivalent for loop."
+Python,Errors,What is exception handling?,Exception handling uses try and except blocks to catch runtime errors so a program does not crash. A finally block runs whatever happens.
+Python,Libraries,What is Pandas used for?,"Pandas is a library for data analysis. Its DataFrame object holds table-like data and supports cleaning, filtering, grouping and reading files such as CSV and Excel."
+Python,Libraries,What is NumPy used for?,NumPy provides fast multi-dimensional arrays and mathematical functions. It is the base for most scientific Python libraries.
+Machine Learning,Basics,What is machine learning?,Machine learning is a branch of AI where computers learn patterns from data instead of being explicitly programmed. The learned model is then used to make predictions on new data.
+Machine Learning,Basics,What is supervised learning?,"Supervised learning trains a model on labelled data, where each input has a known correct output. Classification and regression are the two main kinds."
+Machine Learning,Basics,What is unsupervised learning?,Unsupervised learning finds hidden structure in data that has no labels. Clustering and dimensionality reduction are common examples.
+Machine Learning,Basics,What is overfitting?,"Overfitting happens when a model learns the training data too closely, including its noise, and performs poorly on new data. Regularization, more data and simpler models help reduce it."
+Machine Learning,Basics,What is underfitting?,"Underfitting happens when a model is too simple to capture the pattern in the data, so it performs badly on both training and test data."
+Machine Learning,Evaluation,What is a train-test split?,A train-test split divides the dataset into one part for training the model and another unseen part for testing it. This gives an honest estimate of how the model performs on new data.
+Machine Learning,Evaluation,What is accuracy and when can it mislead?,"Accuracy is the share of predictions that are correct. It can mislead on imbalanced data, where predicting the majority class always gives a high score, so precision, recall and F1 should also be checked."
+Machine Learning,Algorithms,What is linear regression?,Linear regression predicts a continuous value by fitting a straight line (or hyperplane) through the data. It minimizes the squared difference between predicted and actual values.
+Machine Learning,Algorithms,What is a decision tree?,"A decision tree splits data using a series of questions about its features, forming a tree of decisions that ends in a prediction. It is easy to interpret but can overfit."
+Machine Learning,Algorithms,What is K-means clustering?,K-means groups data into K clusters by repeatedly assigning points to the nearest centroid and then moving each centroid to the mean of its points.
+Deep Learning,Basics,What is a neural network?,"A neural network is a model made of layers of connected nodes called neurons. Each neuron applies weights and an activation function, and the network learns by adjusting the weights."
+Deep Learning,Basics,What is an activation function?,"An activation function adds non-linearity to a neuron's output so the network can learn complex patterns. Common examples are ReLU, sigmoid and softmax."
+Deep Learning,Training,What is backpropagation?,Backpropagation is the method used to train neural networks. It computes the error at the output and sends gradients backwards through the layers to update the weights.
+Deep Learning,Architectures,What is a CNN?,A convolutional neural network uses filters that slide over an image to detect features such as edges and shapes. CNNs are the standard choice for image classification.
+Deep Learning,Architectures,What is a transformer?,"A transformer is a neural architecture based on self-attention, which lets every word in a sequence look at every other word. It powers modern language models such as GPT and Gemini."
+Generative AI,Basics,What is generative AI?,"Generative AI refers to models that create new content such as text, images, code or audio, based on patterns learned from large amounts of training data."
+Generative AI,Basics,What is a large language model?,"A large language model (LLM) is a transformer trained on huge text collections to predict the next token. This lets it answer questions, summarize and write text."
+Generative AI,Basics,What is a prompt?,"A prompt is the input or instruction given to a generative model. Clear, specific prompts with context and examples produce better answers."
+Generative AI,Techniques,What is RAG?,Retrieval-Augmented Generation first retrieves relevant documents from a knowledge base and then gives them to an LLM as context. This makes answers more accurate and grounded in your own data.
+Generative AI,Risks,What is hallucination in LLMs?,Hallucination is when a language model produces confident but false or made-up information. Grounding the model with retrieved sources and verifying answers reduces it.
+Generative AI,Techniques,What is fine-tuning?,"Fine-tuning continues training a pre-trained model on a smaller, task-specific dataset so that it adapts to a particular domain or style."
+Generative AI,Basics,What is a token?,"A token is a small piece of text, such as a word or part of a word, that a language model reads and generates. Model limits and costs are measured in tokens."
+Mathematics,Algebra,What is the quadratic formula?,"For ax^2 + bx + c = 0, the solutions are x = (-b ± sqrt(b^2 - 4ac)) / (2a). The part under the root, b^2 - 4ac, is called the discriminant."
+Mathematics,Statistics,"What is the mean, median and mode?","The mean is the average of all values, the median is the middle value when sorted, and the mode is the value that appears most often."
+Mathematics,Statistics,What is standard deviation?,"Standard deviation measures how spread out values are around the mean. A small value means data points are close to the mean, and a large value means they are widely spread."
+Mathematics,Probability,What is probability?,Probability is a number from 0 to 1 that measures how likely an event is. It equals favourable outcomes divided by total equally likely outcomes.
+Mathematics,Calculus,What is a derivative?,"A derivative measures the rate at which a function changes. Geometrically, it is the slope of the tangent line to the curve at a point."
+Mathematics,Linear Algebra,What is a matrix?,A matrix is a rectangular grid of numbers arranged in rows and columns. Matrices are used to represent data and transformations in machine learning.
+Mathematics,Geometry,What is the Pythagorean theorem?,"In a right-angled triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a^2 + b^2 = c^2."
+Science,Physics,What is Newton's second law of motion?,"Newton's second law states that force equals mass times acceleration (F = m x a). A larger force produces a larger acceleration, and a larger mass reduces it."
+Science,Physics,What is the difference between speed and velocity?,"Speed is how fast an object moves and has only magnitude. Velocity also includes direction, so it is a vector."
+Science,Chemistry,What is the pH scale?,"The pH scale measures how acidic or basic a solution is, from 0 to 14. Seven is neutral, lower values are acidic and higher values are basic."
+Science,Chemistry,What is an atom made of?,"An atom has a nucleus containing positively charged protons and neutral neutrons, with negatively charged electrons moving around it."
+Science,Biology,What is photosynthesis?,"Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to make glucose and release oxygen. It takes place in the chloroplasts."
+Science,Biology,What is DNA?,"DNA is the molecule that carries genetic instructions in living things. It is shaped like a double helix and is made of four bases: A, T, G and C."
+Science,Biology,What is the function of mitochondria?,Mitochondria are the cell's powerhouses. They release usable energy in the form of ATP through cellular respiration.
+Study Skills,Techniques,What is the Pomodoro technique?,"The Pomodoro technique splits study time into 25-minute focused sessions separated by 5-minute breaks, with a longer break after four sessions. It helps maintain focus and avoid burnout."
+Study Skills,Techniques,What is active recall?,"Active recall means testing yourself from memory instead of just rereading. Flashcards and practice questions are common ways to use it, and it strengthens long-term memory."
+Study Skills,Techniques,What is spaced repetition?,"Spaced repetition means reviewing material at increasing intervals, such as 1 day, 3 days and 1 week. It fights forgetting and is more effective than cramming."
+Study Skills,Planning,How should I plan my exam preparation?,"List all topics, estimate how long each needs, and schedule them across the days available with revision time at the end. Prioritise weak topics and practise past papers."
